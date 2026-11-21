@@ -1,0 +1,15 @@
+{
+  "session_id": "test_eviction_req4",
+  "active_topic": "wifi_troubleshooting",
+  "pinned": {
+    "ticket_id": null
+  },
+  "recent": [
+    {
+      "role": "user",
+      "content": "Message B: Now I am testing the secondary issue where my network adapter reports an invalid IP configuration on my university laptop inside the building.",
+      "tokens": 27
+    }
+  ],
+  "total_recent_tokens": 27
+}

@@ -1,0 +1,60 @@
+{
+  "session_id": "session_test_456",
+  "active_topic": "ticket_triage",
+  "pinned": {
+    "ticket_id": "IT-4921"
+  },
+  "recent": [
+    {
+      "role": "user",
+      "content": "Hello, I am calling about my ticket IT-4921.",
+      "tokens": 13
+    },
+    {
+      "role": "assistant",
+      "content": "Thank you for providing your ticket number IT-4921. I have noted this in your support record. How can I assist you with this ticket today?",
+      "tokens": 31
+    },
+    {
+      "role": "user",
+      "content": "Hello, I am calling about my ticket IT-4921.",
+      "tokens": 13
+    },
+    {
+      "role": "assistant",
+      "content": "Thank you for providing your ticket number IT-4921. I have noted this in your support record. How can I assist you with this ticket today?",
+      "tokens": 31
+    },
+    {
+      "role": "user",
+      "content": "Hello, I am calling about my ticket IT-4921.",
+      "tokens": 13
+    },
+    {
+      "role": "assistant",
+      "content": "Thank you for providing your ticket number IT-4921. I have noted this in your support record. How can I assist you with this ticket today?",
+      "tokens": 31
+    },
+    {
+      "role": "user",
+      "content": "Hello, I am calling about my ticket IT-4921.",
+      "tokens": 13
+    },
+    {
+      "role": "assistant",
+      "content": "Thank you for providing your ticket number IT-4921. I have noted this in your support record. How can I assist you with this ticket today?",
+      "tokens": 31
+    },
+    {
+      "role": "user",
+      "content": "Hello, I am calling about my ticket IT-4921.",
+      "tokens": 13
+    },
+    {
+      "role": "assistant",
+      "content": "Thank you for providing your ticket number IT-4921. I have noted this in your support record. How can I assist you with this ticket today?",
+      "tokens": 31
+    }
+  ],
+  "total_recent_tokens": 220
+}

@@ -1,0 +1,18 @@
+{
+  "session_id": "eval_sess_A_f1e016",
+  "active_topic": "ticket_triage",
+  "pinned": {
+    "ticket_id": "IT-1111"
+  },
+  "recent": [
+    {
+      "role": "user",
+      "content": "My ticket is IT-1111."
+    },
+    {
+      "role": "assistant",
+      "content": "Thank you for providing your ticket number IT-1111. I have noted this in your support record. How can I assist you with this ticket today?"
+    }
+  ],
+  "total_recent_tokens": 39
+}

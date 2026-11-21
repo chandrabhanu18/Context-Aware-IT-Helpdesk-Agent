@@ -1,0 +1,60 @@
+{
+  "session_id": "error_test_existing_turn",
+  "active_topic": "ticket_triage",
+  "pinned": {
+    "ticket_id": "IT-7721"
+  },
+  "recent": [
+    {
+      "role": "user",
+      "content": "Turn 1: My ticket is IT-7721.",
+      "tokens": 12
+    },
+    {
+      "role": "assistant",
+      "content": "Thank you for providing your ticket number IT-7721. I have noted this in your support record. How can I assist you with this ticket today?",
+      "tokens": 31
+    },
+    {
+      "role": "user",
+      "content": "Turn 1: My ticket is IT-7721.",
+      "tokens": 12
+    },
+    {
+      "role": "assistant",
+      "content": "Thank you for providing your ticket number IT-7721. I have noted this in your support record. How can I assist you with this ticket today?",
+      "tokens": 31
+    },
+    {
+      "role": "user",
+      "content": "Turn 1: My ticket is IT-7721.",
+      "tokens": 12
+    },
+    {
+      "role": "assistant",
+      "content": "Thank you for providing your ticket number IT-7721. I have noted this in your support record. How can I assist you with this ticket today?",
+      "tokens": 31
+    },
+    {
+      "role": "user",
+      "content": "Turn 1: My ticket is IT-7721.",
+      "tokens": 12
+    },
+    {
+      "role": "assistant",
+      "content": "Thank you for providing your ticket number IT-7721. I have noted this in your support record. How can I assist you with this ticket today?",
+      "tokens": 31
+    },
+    {
+      "role": "user",
+      "content": "Turn 1: My ticket is IT-7721.",
+      "tokens": 12
+    },
+    {
+      "role": "assistant",
+      "content": "Thank you for providing your ticket number IT-7721. I have noted this in your support record. How can I assist you with this ticket today?",
+      "tokens": 31
+    }
+  ],
+  "total_recent_tokens": 215
+}

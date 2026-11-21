@@ -1,0 +1,20 @@
+{
+  "session_id": "eval_evict_22a77f0d",
+  "active_topic": "wifi_troubleshooting",
+  "pinned": {
+    "ticket_id": "IT-9012"
+  },
+  "recent": [
+    {
+      "role": "user",
+      "content": "Also explain the DNS flush and DHCP renewal commands step by step in detail.",
+      "tokens": 15
+    },
+    {
+      "role": "assistant",
+      "content": "Thank you for reaching out to Campus IT Support. How can I assist you further with your technology needs today?",
+      "tokens": 22
+    }
+  ],
+  "total_recent_tokens": 37
+}

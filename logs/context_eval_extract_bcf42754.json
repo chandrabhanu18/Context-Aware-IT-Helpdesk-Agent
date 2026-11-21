@@ -1,0 +1,35 @@
+{
+  "session_id": "eval_extract_bcf42754",
+  "active_topic": "wifi_troubleshooting",
+  "pinned": {
+    "ticket_id": "IT-4592",
+    "user_os": "Windows"
+  },
+  "recent": [
+    {
+      "role": "user",
+      "content": "Good morning IT support"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello! I am your Campus IT Helpdesk assistant. How can I help you resolve your technical issues today?"
+    },
+    {
+      "role": "user",
+      "content": "I was assigned ticket IT-4592 yesterday."
+    },
+    {
+      "role": "assistant",
+      "content": "Thank you for providing your ticket number IT-4592. I have noted this in your support record. How can I assist you with this ticket today?"
+    },
+    {
+      "role": "user",
+      "content": "My Windows laptop cannot connect to eduroam WiFi"
+    },
+    {
+      "role": "assistant",
+      "content": "I see that your WiFi in the library dropped and shows 'connected without internet' on your Mac. This typically happens due to an IP address lease conflict or an expired campus authentication token. Would you like me to guide you through the Mac troubleshooting steps to restore your connection?"
+    }
+  ],
+  "total_recent_tokens": 131
+}

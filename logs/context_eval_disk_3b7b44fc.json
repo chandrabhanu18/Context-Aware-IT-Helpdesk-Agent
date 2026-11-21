@@ -1,0 +1,18 @@
+{
+  "session_id": "eval_disk_3b7b44fc",
+  "active_topic": "ticket_triage",
+  "pinned": {
+    "ticket_id": "IT-3344"
+  },
+  "recent": [
+    {
+      "role": "user",
+      "content": "Ticket IT-3344 status inquiry"
+    },
+    {
+      "role": "assistant",
+      "content": "I have checked your ticket IT-3344. Its current status is 'In Progress' with our campus IT network engineering team. All updates will be sent to your student email."
+    }
+  ],
+  "total_recent_tokens": 43
+}
