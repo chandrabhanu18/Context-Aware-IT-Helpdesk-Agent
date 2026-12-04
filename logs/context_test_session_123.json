@@ -54,7 +54,17 @@
       "role": "assistant",
       "content": "Hello! I am your Campus IT Helpdesk assistant. How can I help you resolve your technical issues today?",
       "tokens": 22
+    },
+    {
+      "role": "user",
+      "content": "Hi, I need help resetting my password.",
+      "tokens": 9
+    },
+    {
+      "role": "assistant",
+      "content": "Hello! I am your Campus IT Helpdesk assistant. How can I help you resolve your technical issues today?",
+      "tokens": 22
     }
   ],
-  "total_recent_tokens": 155
+  "total_recent_tokens": 186
 }

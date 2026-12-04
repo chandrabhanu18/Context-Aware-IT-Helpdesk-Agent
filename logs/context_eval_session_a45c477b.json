@@ -1,0 +1,26 @@
+{
+  "session_id": "eval_session_a45c477b",
+  "active_topic": "ticket_triage",
+  "pinned": {
+    "ticket_id": "IT-8812",
+    "user_os": "Mac"
+  },
+  "recent": [
+    {
+      "role": "user",
+      "content": "Can you give me the Mac troubleshooting steps?",
+      "tokens": 9
+    },
+    {
+      "role": "user",
+      "content": "Okay, I fixed the WiFi. Let's go back to my original ticket. Can you confirm the status of the ticket I mentioned earlier?",
+      "tokens": 28
+    },
+    {
+      "role": "assistant",
+      "content": "I have checked your ticket IT-8812. Its current status is 'In Progress' with our campus IT network engineering team. All updates will be sent to your student email.",
+      "tokens": 36
+    }
+  ],
+  "total_recent_tokens": 73
+}

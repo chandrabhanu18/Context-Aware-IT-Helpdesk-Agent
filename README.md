@@ -294,9 +294,21 @@ docker-compose down
 
 ## Running Automated Tests
 
+### Run Everything with One Command:
+```bash
+python test_all.py
+```
+This runs the full Pytest suite (unit, eviction, rollback, and schema tests) followed immediately by the standalone 5-turn evaluation script (`eval_5_turns.py`). It automatically spawns the API server if it is not already running and returns exit code 0 when all tests pass.
+
+### Individual Test Commands:
 Run the full pytest suite:
 ```bash
 pytest tests/ -v
+```
+
+Run the standalone 5-turn evaluation:
+```bash
+python eval_5_turns.py
 ```
 
 The test suite covers:
